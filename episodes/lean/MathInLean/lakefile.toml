@@ -1,0 +1,10 @@
+name = "MathInLean"
+version = "0.1.0"
+defaultTargets = ["mathinlean"]
+
+[[lean_lib]]
+name = "MathInLean"
+
+[[lean_exe]]
+name = "mathinlean"
+root = "Main"
