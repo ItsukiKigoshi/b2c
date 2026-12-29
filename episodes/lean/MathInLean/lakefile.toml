@@ -8,3 +8,7 @@ name = "MathInLean"
 [[lean_exe]]
 name = "mathinlean"
 root = "Main"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
